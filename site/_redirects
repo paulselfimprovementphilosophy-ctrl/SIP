@@ -1,20 +1,16 @@
-# Addresses from the old WordPress site, sent to the matching new page (Cloudflare Pages).
-/our-services /services/ 301
-/our-services/ /services/ 301
-/about-us /about/ 301
-/about-us/ /about/ 301
-/contacts /contact/ 301
-/contacts/ /contact/ 301
-/book-online-large /contact/ 301
-/book-online-large/ /contact/ 301
-/services/couples-therapy /services/ 301
-/services/couples-therapy/ /services/ 301
-/services/depression-therapy /services/ 301
-/services/depression-therapy/ /services/ 301
-/services/anxiety-and-stress-management /services/ 301
-/services/anxiety-and-stress-management/ /services/ 301
-/services/personal-growth-and-self-improvement /services/ 301
-/services/personal-growth-and-self-improvement/ /services/ 301
-/shop /services/ 301
-/shop/ /services/ 301
-/product/* /services/ 301
+# Addresses from the old WordPress site, sent to the matching page (Cloudflare Pages).
+/our-services /#services 301
+/our-services/ /#services 301
+/book-online-large /contacts 301
+/book-online-large/ /contacts 301
+/shop /#pricing 301
+/shop/ /#pricing 301
+/services/couples-therapy /couples-therapy 301
+/services/couples-therapy/ /couples-therapy 301
+/services/depression-therapy /depression-therapy 301
+/services/depression-therapy/ /depression-therapy 301
+/services/anxiety-and-stress-management /anxiety-and-stress-management 301
+/services/anxiety-and-stress-management/ /anxiety-and-stress-management 301
+/services/personal-growth-and-self-improvement /personal-growth-and-self-improvement 301
+/services/personal-growth-and-self-improvement/ /personal-growth-and-self-improvement 301
+/product/* /#pricing 301

@@ -1,0 +1,76 @@
+/* Added for this archive. A few of the old WordPress scripts, styles and icon
+   fonts could not be recovered; these rules stand in for them. */
+
+/* Sections that waited for an entrance animation */
+.elementor-invisible { visibility: visible !important; opacity: 1 !important; }
+
+/* Service cards: a two-column grid instead of the missing slider styles */
+.sc_services_slider .slider_container { height: auto !important; overflow: visible !important; }
+.sc_services_slider .swiper-wrapper {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  height: auto !important;
+  transform: none !important;
+}
+.sc_services_slider .swiper-slide { width: auto !important; height: auto !important; margin: 0 !important; }
+.sc_services_slider .sc_services_item { display: block !important; width: 100% !important; }
+@media (max-width: 767px) {
+  .sc_services_slider .swiper-wrapper { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Header menu and its drop-down */
+.sc_layouts_menu,
+.sc_layouts_menu .sc_layouts_menu_nav,
+.sc_layouts_menu .sc_layouts_menu_nav > li { visibility: visible !important; opacity: 1 !important; }
+.sc_layouts_menu { overflow: visible !important; }
+.sc_layouts_menu .sc_layouts_menu_nav > li { position: relative; }
+.sc_layouts_menu .sc_layouts_menu_nav > li > ul { display: none; }
+.sc_layouts_menu .sc_layouts_menu_nav > li:hover > ul,
+.sc_layouts_menu .sc_layouts_menu_nav > li:focus-within > ul {
+  display: block !important; visibility: visible !important; opacity: 1 !important; z-index: 1000;
+}
+.sc_layouts_menu .sc_layouts_menu_nav > li > ul li { visibility: visible !important; }
+
+/* Icons whose font files are gone would show as empty boxes */
+[class^="icon-"]::before, [class*=" icon-"]::before,
+[class^="icon-"]::after, [class*=" icon-"]::after,
+[class*="trx_addons_icon-"]::before { content: none !important; }
+
+/* Keep form fields inside their panel */
+form input, form textarea { box-sizing: border-box !important; max-width: 100% !important; }
+
+/* Phone menu: plain symbols in place of the lost icon font */
+.sc_layouts_menu_mobile_button_burger a::before { content: "\2630" !important; font: 26px/1 Arial, sans-serif !important; color: #0d1126; }
+.sc_layouts_menu_mobile_button_burger .sc_layouts_item_icon::before { content: none !important; }
+
+/* The shop is not part of this archive, so hide its cart counter */
+.elementor-widget-trx_sc_layouts_cart, .sc_layouts_cart { display: none !important; }
+
+/* Standard symbols where the lost icon font left empty boxes */
+.sldr-btn::after, .link_icon::before { content: "\2192" !important; font-family: Arial, sans-serif !important; }
+.open_child_menu::before { content: "\25BE" !important; font-family: Arial, sans-serif !important; }
+.menu_button_close_icon::before, .adp-popup-close::before { content: "\00D7" !important; font-family: Arial, sans-serif !important; }
+
+/* Always show the words Read More on the service cards */
+.sc_services_item_more_link .link_text { visibility: visible !important; opacity: 1 !important; width: auto !important; max-width: none !important; text-indent: 0 !important; margin-right: 8px !important; }
+
+/* Consultation panel: replaces the WordPress contact form, which cannot send here */
+.consult { scroll-margin-top: 80px; }
+.consult h3 { margin: 0 0 14px; }
+.consult-btn { display: block; box-sizing: border-box; max-width: 340px; margin: 18px 0 0; padding: 17px 24px; text-align: center; font-weight: 700; border: 2px solid #1b4b9b; background: #1b4b9b; color: #fff !important; }
+.consult-btn-alt { background: transparent; color: #1b4b9b !important; }
+.consult-btn:hover, .consult-btn:focus { background: #0d1126; border-color: #0d1126; color: #fff !important; }
+.consult .consult-note { margin-top: 20px !important; overflow-wrap: anywhere; }
+
+/* Pricing: equal-height cards with the buttons lined up */
+#pricing, #services { scroll-margin-top: 20px; }
+.sc_price_columns_wrap { display: flex; flex-wrap: wrap; }
+.sc_price_columns_wrap > [class*="trx_addons_column-"] { display: flex; }
+.sc_price_item, .sc_price_item_inner, .sc_price_item_info { display: flex !important; flex-direction: column; flex: 1 1 auto; width: 100%; box-sizing: border-box; }
+.sc_price_item_link { margin-top: auto !important; align-self: flex-start; }
+#pricing .sc_price { margin-top: 34px; }
+#pricing .sc_price_item_inner { padding-left: 32px !important; padding-right: 32px !important; }
+#pricing .sc_price_item_link { display: block; width: 100%; box-sizing: border-box; padding-left: 12px !important; padding-right: 12px !important; text-align: center !important; background: #1b4b9b !important; border-color: #1b4b9b !important; color: #fff !important; }
+#pricing .sc_price_item_link::before, #pricing .sc_price_item_link::after { display: none !important; }
+#pricing .sc_price_item_link:hover, #pricing .sc_price_item_link:focus { background: #0d1126 !important; }
