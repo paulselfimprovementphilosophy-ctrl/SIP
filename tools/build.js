@@ -63,7 +63,8 @@ let count = 0;
 for (const f of walk(path.join(SRC, 'pages'))) {
   const rel = path.relative(path.join(SRC, 'pages'), f);
   const depth = rel.split(path.sep).length - 1;
-  const rootPath = depth === 0 ? '' : '../'.repeat(depth);
+  // 404.html is served at any missing address, so its links must start from the site root
+  const rootPath = rel === '404.html' ? '/' : '../'.repeat(depth);
   let body = read(f);
   const m = body.match(/^<!--page([\s\S]*?)-->\s*/);
   if (!m) throw new Error('Missing <!--page ...--> header in ' + rel);
